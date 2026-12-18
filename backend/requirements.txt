@@ -4,5 +4,5 @@ djangorestframework-simplejwt>=5.5.1
 django-cors-headers>=4.9
 django-cleanup>=9.0
 drf-spectacular>=0.28
-pillow>=11
+pillow>=13.0.0
 gunicorn>=23
